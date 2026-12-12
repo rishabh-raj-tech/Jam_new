@@ -1,0 +1,31 @@
+/* Centralized Jammie.ai Design System Tokens
+   Swap these CSS variables to re-skin the game with official brand colors tomorrow. */
+:root {
+  --jam-bg: #000000;
+  --jam-surface: #0e0e0e;
+  --jam-surface-elevated: #181818;
+  --jam-surface-card: #ffffff;
+  --jam-text: #ffffff;
+  --jam-text-muted: #a3a3a3;
+  --jam-text-inverse: #0a0a0a;
+  --jam-border: rgba(255, 255, 255, 0.22);
+  --jam-border-strong: #ffffff;
+
+  /* Legendary Gold Card Accent (used exclusively for Level 5 Victory Card) */
+  --jam-gold-bg: #faf0ca;
+  --jam-gold-surface: #fff9e6;
+  --jam-gold-accent: #8a6508;
+  --jam-gold-border: #b8860b;
+  --jam-gold-text: #1b1b1b;
+
+  /* Typography */
+  --jam-font-display: 'Sofia Sans Extra Condensed', 'Impact', sans-serif;
+  --jam-font-body: 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+  --jam-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Radii & Spacing */
+  --jam-radius-sm: 4px;
+  --jam-radius-md: 10px;
+  --jam-radius-lg: 16px;
+  --jam-radius-xl: 24px;
+}

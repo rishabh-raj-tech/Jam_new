@@ -1,0 +1,6 @@
+{
+  "name": "Let's Jam — Jammie.ai",
+  "description": "A minimalist black-and-white 2D arcade fighting game where five tech founders battle five villains across five levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
